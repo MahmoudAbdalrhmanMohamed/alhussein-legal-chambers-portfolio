@@ -191,7 +191,7 @@ export default defineResuxConfig({
   },
   modules: [
     [fontsModule, {
-      strategy: 'lazy',
+      strategy: 'preload',
       deferUntilPageLoad: true,
       preconnect: true,
       google: [
