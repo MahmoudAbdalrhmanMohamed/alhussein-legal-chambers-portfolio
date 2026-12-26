@@ -855,6 +855,15 @@ function onMobileQuickIndexClick() {
           >
             Resux
           </a>
+          <span class="opacity-50">•</span>
+          <a
+            href="https://el-hassan-resux-portfolio.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="underline text-[var(--ink)] hover:text-[var(--accent)] transition-colors"
+          >
+            {{ lang === 'ar' ? 'موقع الحسن المهني' : "El Hassan's Food Safety Portfolio" }}
+          </a>
         </div>
       </div>
     </footer>
