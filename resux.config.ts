@@ -192,7 +192,6 @@ export default defineResuxConfig({
   modules: [
     [fontsModule, {
       strategy: 'preload',
-      deferUntilPageLoad: true,
       preconnect: true,
       google: [
         { name: 'IBM Plex Sans Arabic', weights: [400, 600, 700] },
